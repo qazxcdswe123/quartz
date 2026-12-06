@@ -10,6 +10,7 @@ configuration:
     - "**/LLM-Wiki/**"
     - "**/AI/**"
     - "**/llm-wiki/**"
+    - "**/[Aa][Gg][Ee][Nn][Tt][Ss].[Mm][Dd]"
   contentIndex:
     enableRSS: false
 plugins:
