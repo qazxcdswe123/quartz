@@ -9,4 +9,4 @@ rm -rf content
 
 git clone --depth 1 $private_gh_url content
 
-npx quartz build
+npm run quartz -- build

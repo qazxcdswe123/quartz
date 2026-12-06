@@ -1,0 +1,21 @@
+extends: default
+configuration:
+  pageTitle: YuNing's Thought
+  baseUrl: blog.ynchen.me
+  analytics: null
+  ignorePatterns:
+    - "**/Ignore/**"
+    - "**/Secret/**"
+    - "**/.obsidian/**"
+    - "**/LLM-Wiki/**"
+    - "**/AI/**"
+    - "**/llm-wiki/**"
+  contentIndex:
+    enableRSS: false
+plugins:
+  - source: "@quartz-community/created-modified-date"
+    options:
+      priority: [frontmatter]
+  - source: "@quartz-community/obsidian-flavored-markdown"
+    options:
+      mermaid: false
