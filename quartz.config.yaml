@@ -10,6 +10,8 @@ configuration:
     - "**/LLM-Wiki/**"
     - "**/AI/**"
     - "**/llm-wiki/**"
+    - "**/{_mdbase,_mdBase}/**"
+    - "**/{TaskNotes,TaskNots}/**"
     - "**/[Aa][Gg][Ee][Nn][Tt][Ss].[Mm][Dd]"
   contentIndex:
     enableRSS: false
